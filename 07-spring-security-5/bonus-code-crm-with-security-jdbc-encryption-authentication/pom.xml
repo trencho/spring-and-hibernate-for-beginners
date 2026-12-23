@@ -10,8 +10,8 @@
 	<name>crm-with-security-jdbc-encryption-authentication</name>
 
 	<properties>
-		<springframework.version>5.2.3.RELEASE</springframework.version>
-		<springsecurity.version>5.0.3.RELEASE</springsecurity.version>
+		<springframework.version>7.0.9</springframework.version>
+		<springsecurity.version>7.0.9</springsecurity.version>
 
 		<hibernate.version>5.4.1.Final</hibernate.version>
         <mysql.connector.version>8.0.16</mysql.connector.version>
